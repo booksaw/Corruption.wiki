@@ -5,4 +5,4 @@ The game is comprised of several types of object:
 * Interactables, used for more basic components of the game with basic rendering methods.
 * Backgrounds, used for well, backgrounds
 
-[sprites](https://github.com/booksaw/Corruption/wiki/Sprites), Used for things which are controlled or need updating regularly. 
+[Sprites](https://github.com/booksaw/Corruption/wiki/Sprites), Used for things which are controlled or need updating regularly. 
